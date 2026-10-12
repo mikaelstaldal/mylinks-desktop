@@ -14,7 +14,7 @@ A desktop client for [MyLinks](https://github.com/mikaelstaldal/mylinks), built 
 
 ## Requirements
 
-- Go 1.25 or later.
+- Go 1.26.9 or later.
 - GTK4 libraries are installed on your system, see https://github.com/diamondburned/gotk4-examples/tree/master
 
 ## Build

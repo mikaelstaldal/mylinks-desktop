@@ -1,6 +1,6 @@
 module mylinks-desktop
 
-go 1.25
+go 1.26.9
 
 require github.com/diamondburned/gotk4/pkg v0.3.1
 

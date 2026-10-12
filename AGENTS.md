@@ -2,7 +2,7 @@
 
 #### Build/Configuration Instructions
 The project is written in Go and uses GTK4. 
-- **Requirements**: Go 1.25 or later.
+- **Requirements**: Go 1.26.9 or later.
 - **Build**: Use standard Go build commands:
   ```bash
   go build -o mylinks-desktop .
